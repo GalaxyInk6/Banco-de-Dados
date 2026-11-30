@@ -1,0 +1,9 @@
+projeto-ecommerce-mysql/
+├── .gitignore
+├── README.md
+├── sql/
+│   ├── 01_estrutura_e_views.sql
+│   ├── 02_funcoes_e_procedures.sql
+│   └── 03_seguranca_usuarios_roles.sql
+└── backend/
+    └── conexao_ecommerce.py
