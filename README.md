@@ -10,11 +10,11 @@ Estrutura de banco de dados relacional no MySQL integrada a um backend em Python
 * `backend/conexao_ecommerce.py` — Script em Python que conecta ao MySQL com o usuário `app_ecommerce` e executa a procedure de consulta de pedidos.
 * `.gitignore` — Ignora arquivos temporários do Python, credenciais locais e pastas de ambiente/IDE.
 
-## Execução no MySQL
+## Etapas de execução no MySQL
 
 1. Abra o **MySQL Workbench** conectado como `root`.
 2. Abra o arquivo `banco_ecommerce_completo.sql`.
-3. Execute o script completo para criar o banco `aula_ecommerce` e todas as suas estruturas e permissões.
+3. Execute o script completo para criar o banco `aula_ecommerce` e todas as suas estruturas, permissões.
 
 ## Execução do Backend em Python
 
