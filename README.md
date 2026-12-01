@@ -22,6 +22,6 @@ Estrutura de banco de dados relacional no MySQL integrada a um backend em Python
    ```bash
    pip install mysql-connector-python
 
-## - Bash - 
+## - Bash -
 
-* 'python backend/conexao_ecommerce.py'
+* python backend/conexao_ecommerce.py
