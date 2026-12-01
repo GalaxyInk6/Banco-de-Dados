@@ -2,7 +2,7 @@
 
 Estrutura de banco de dados relacional no MySQL integrada a um backend em Python, contemplando integridade, views, funções, procedures, controle de acesso (usuários, privilégios e roles) e gestão via GitHub.
 
-ALunos: Arthur Alexandre Lima de Oliveira
+Alunos: Arthur Alexandre Lima de Oliveira
 
 ## MySQL
 
