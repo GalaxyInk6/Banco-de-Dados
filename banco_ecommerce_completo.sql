@@ -1,6 +1,4 @@
--- ====================================================================
--- SCRIPT COMPLETO: BANCO DE DADOS E-COMMERCE (MYSQL)
--- ====================================================================
+-- BANCO DE DADOS E-COMMERCE (MYSQL)
 
 DROP DATABASE IF EXISTS aula_ecommerce;
 CREATE DATABASE aula_ecommerce;
@@ -352,4 +350,3 @@ GRANT r_analise TO 'daniel_estagio'@'localhost';
 SET DEFAULT ROLE r_analise FOR 'daniel_estagio'@'localhost';
 
 FLUSH PRIVILEGES;
-
