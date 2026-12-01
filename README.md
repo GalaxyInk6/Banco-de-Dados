@@ -1,22 +1,23 @@
-# Projeto E-commerce — MySQL e Backend Python -
+# Projeto E-commerce — MySQL e Backend Python
 
-Estrutura de banco de dados relacional no MySQL integrada a um backend em Python, contemplando integridade, views, funções, procedures, controle de acesso (usuários, privilégios e roles) e gestão via GitHub.
+Estrutura de banco de dados relacional no MySQL integrada a um backend em Python, contemplando restrições de integridade, views, funções, procedures, controle de acesso (usuários, privilégios e roles) e gestão via GitHub.
 
-Alunos: Arthur Alexandre Lima de Oliveira
+**Aluno:** Arthur Alexandre Lima de Oliveira
 
-## MySQL
+## Estrutura do Repositório
 
-1. `sql/01_estrutura_e_views.sql` — o banco `aula_ecommerce`, tabelas com restrições de integridade e views.
-2. `sql/02_funcoes_e_procedures.sql` — funções e procedures de regra de negócio.
-3. `sql/03_seguranca_usuarios_roles.sql` — usuários, princípio do menor privilégio e roles.
+* `banco_ecommerce_completo.sql` — Script completo com a criação do banco `aula_ecommerce`, tabelas, views, funções, procedures, usuários, permissões e roles.
+* `backend/conexao_ecommerce.py` — Script em Python que conecta ao MySQL com o usuário `app_ecommerce` e executa a procedure de consulta de pedidos.
+* `.gitignore` — Ignora arquivos temporários do Python, credenciais locais e pastas de ambiente/IDE.
+
+## Execução no MySQL
+
+1. Abra o **MySQL Workbench** conectado como `root`.
+2. Abra o arquivo `banco_ecommerce_completo.sql`.
+3. Execute o script completo para criar o banco `aula_ecommerce` e todas as suas estruturas e permissões.
 
 ## Execução do Backend em Python
 
-1. conector oficial:
+1. Instale o conector oficial do MySQL:
    ```bash
    pip install mysql-connector-python
-   ```
-2. Execute o script:
-   ```bash
-   python backend/conexao_ecommerce.py
-   ```
